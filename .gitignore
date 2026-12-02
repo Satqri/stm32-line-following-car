@@ -1,0 +1,39 @@
+# macOS Finder and AppleDouble files
+.DS_Store
+._*
+.AppleDouble/
+.Spotlight-V100/
+.Trashes/
+.fseventsd/
+
+# Windows Explorer
+Thumbs.db
+Desktop.ini
+
+# STM32CubeIDE / Eclipse workspace state and build directories
+.metadata/
+Debug/
+Release/
+
+# CMake build directories and generated files
+build/
+cmake-build-*/
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+compile_commands.json
+CMakeUserPresets.json
+
+# Local compiler, linker and firmware output
+*.o
+*.d
+*.su
+*.elf
+*.map
+*.hex
+*.bin
+
+# Editor swap and backup files
+*.swp
+*.swo
+*~
